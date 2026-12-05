@@ -1,0 +1,6 @@
+interface:
+  display_name: "自由剪片器楚狐狸（大冰的小屋）"
+  icon_small: "./assets/cabin-logo.jpg"
+  icon_large: "./assets/cabin-logo.jpg"
+  short_description: "从直播录像选取口播和弹唱高光，保留现场同期声，交付原声小样、来源时码与剪辑表"
+  default_prompt: "用 $chuhuli-dabing-free-clipper 先找五段大冰的口播小样，画面暖一点、低饱和，每段附原帖和时码。"
